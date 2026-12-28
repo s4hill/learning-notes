@@ -5,9 +5,10 @@ Notes I write while learning — Python, AI/ML and Android. Short, practical, an
 ## Index
 
 - [Python: lists, tuples, sets & dicts — when to use which](python/01-collections.md)
+- [Python comprehensions — list, dict, set and generator](python/02-comprehensions.md)
 
 ## How I use this repo
 
 - One topic per file, with examples I actually ran
-- Updated a couple of times a week as I learn
+- Updated daily as I learn
 - If a note helped you, a star is appreciated ⭐
