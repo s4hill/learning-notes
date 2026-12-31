@@ -8,6 +8,7 @@ Notes I write while learning — Python, AI/ML and Android. Short, practical, an
 - [Python comprehensions — list, dict, set and generator](python/02-comprehensions.md)
 - [Python decorators — wrapping a function without changing it](python/03-decorators.md)
 - [Python generators — produce values one at a time with `yield`](python/04-generators.md)
+- [Python error handling — `try` / `except` without hiding bugs](python/05-error-handling.md)
 
 ## How I use this repo
 
